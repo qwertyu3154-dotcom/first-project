@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML + CSS + Python</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#111;
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            min-height:100vh;
+            padding:40px;
+        }
+
+        .wrapper{
+            display:flex;
+            flex-direction:column;
+            gap:40px;
+        }
+
+        .container{
+            width:1100px;
+            height:500px;
+            background:black;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:50px;
+            border-radius:10px;
+        }
+
+        .text{
+            width:50%;
+        }
+
+        .text h2{
+            font-size:28px;
+            letter-spacing:3px;
+            margin-bottom:30px;
+            line-height:1.4;
+        }
+
+        .text h1{
+            font-size:110px;
+            font-weight:bold;
+        }
+
+        .logo{
+            width:40%;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        /* CSS BLOCK */
+
+        .css-title{
+            color:#2965f1;
+        }
+
+        .css-box{
+            width:300px;
+            height:350px;
+            background:#2965f1;
+            clip-path:polygon(10% 0%, 90% 0%, 100% 100%, 50% 90%, 0% 100%);
+            position:relative;
+        }
+
+        .css-box::before{
+            content:"3";
+            position:absolute;
+            top:40px;
+            left:50%;
+            transform:translateX(-50%);
+            font-size:220px;
+            color:white;
+            font-weight:bold;
+        }
+
+        /* PYTHON BLOCK */
+
+        .python-title{
+            color:#ffd43b;
+        }
+
+        .python-box{
+            width:320px;
+            height:320px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .python-icon{
+            position:relative;
+            width:220px;
+            height:220px;
+        }
+
+        .top{
+            position:absolute;
+            width:120px;
+            height:120px;
+            background:#3776ab;
+            border-radius:30px;
+            top:0;
+            left:20px;
+        }
+
+        .top::before{
+            content:"";
+            position:absolute;
+            width:25px;
+            height:25px;
+            background:white;
+            border-radius:50%;
+            top:35px;
+            right:20px;
+        }
+
+        .bottom{
+            position:absolute;
+            width:120px;
+            height:120px;
+            background:#ffd43b;
+            border-radius:30px;
+            bottom:0;
+            right:20px;
+        }
+
+        .bottom::before{
+            content:"";
+            position:absolute;
+            width:25px;
+            height:25px;
+            background:white;
+            border-radius:50%;
+            bottom:35px;
+            left:20px;
+        }
+
+        .footer{
+            position:fixed;
+            bottom:20px;
+            left:20px;
+            color:#666;
+            font-size:20px;
+            letter-spacing:2px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+
+        <!-- CSS BLOCK -->
+
+        <div class="container">
+
+            <div class="text">
+                <h2>
+                    СОЗДАНИЕ САЙТОВ<br>
+                    КАЙДЗЕН РАЗРАБОТКА
+                </h2>
+
+                <h1 class="css-title">CSS</h1>
+            </div>
+
+            <div class="logo">
+                <div class="css-box"></div>
+            </div>
+
+        </div>
+
+        <!-- PYTHON BLOCK -->
+
+        <div class="container">
+
+            <div class="text">
+                <h2>
+                    СОЗДАНИЕ САЙТОВ<br>
+                    КАЙДЗЕН РАЗРАБОТКА
+                </h2>
+
+                <h1 class="python-title">PYTHON</h1>
+            </div>
+
+            <div class="logo">
+
+                <div class="python-box">
+
+                    <div class="python-icon">
+                        <div class="top"></div>
+                        <div class="bottom"></div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">ITDOCTOR</div>
+
+</body>
+</html>
